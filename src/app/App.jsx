@@ -1,6 +1,7 @@
 import {useState} from "react";
 import Login from "../pages/login/login";
 import Register from "../pages/register/reigster";
+import Landing from "../pages/home/landing.jsx";
 import FlexExample from "../components/flex";
 import {createBrowserRouter, RouterProvider} from "react-router";
 import { Toaster } from "react-hot-toast";
@@ -20,8 +21,8 @@ function App() {
       element: <Register />,
     },
     {
-      path: "/flex-example",
-      element: <FlexExample />,
+      path: "/landing",
+      element: <Landing />,
     },
     {
       path: "*",

@@ -10,7 +10,7 @@ const Register = () => {
     password: "",
   });
 
-  const navigate= useNavigate()
+  const navigate = useNavigate()
 
 
   async function reigster(e){
@@ -37,7 +37,6 @@ const Register = () => {
     }
   }catch (error) {
     console.error("Error during registration:", error);
-   
     toast.error("An error occurred. Please try again later.");
   }
   }
